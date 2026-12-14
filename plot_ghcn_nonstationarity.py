@@ -19,7 +19,7 @@ if __name__=="__main__":
     windows = [15, 30, 45, 60]
     plot_doy_ix = 120
     plot_dist = "fisk"
-    plot_window = 15
+    plot_window = 45
     cmap_name = "RdYlBu"
 
     pkl_path = Path("data/nonstationarity/nonst_USC00018446.pkl")

@@ -67,7 +67,7 @@ def calc_spi_dists(
             eagg = np.array(eagg)
 
             tmp_params_spie,tmp_err_spie = fit_and_check_dists(
-                    x=pagg,
+                    x=eagg,
                     distributions=distributions,
                     hist_bins=hist_bins,
                     hist_bounds=hist_bounds_spie,
@@ -173,7 +173,7 @@ if __name__=="__main__":
         #station_id="USC00015465",
         station_id=sid,
         dist_years=30,
-        dist_frequency_years=5,
+        dist_frequency_years=10,
         min_samples=28,
         spi_args=spi_args,
         )

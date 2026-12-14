@@ -34,14 +34,14 @@ if __name__=="__main__":
         "precip",
         "eff_precip",
         "avg_precip",
-        "diff_precip",
+        #"diff_precip",
         ]
 
     standard_precip_forms = [
-        "dspi"
-        #"spi",
+        #"dspi"
+        "spi",
         #"wspi",
-        #"jng",
+        "jng",
         ]
 
     line_labels = {
